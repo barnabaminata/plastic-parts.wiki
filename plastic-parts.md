@@ -1,0 +1,2 @@
+[plastic parts](http://www.redgage.com/blogs/simonhopes/how-to-navigate-the-injection-moulding-process-in-4-easy-steps.html) - Remember to put some part of your budget towards 3D design and printing. Designing the mould for plastic parts is an important part of the process and if there is a 3D model it makes the stage easier and helps the manufacturer understand what needs to be done in order to get the tool made.
+
